@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Foldit:wght@500&display=swap');
+*{
+    padding: 0px;
+    margin: 0px;
+}
+#loadingContainer{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    background: rgb(2,0,36);
+    /* background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%); */
+    background-image: linear-gradient(to right, #e4afcb 0%, #b8cbb8 0%, #b8cbb8 0%, #e2c58b 30%, #c2ce9c 64%, #7edbdc 100%);
+    /* background: radial-gradient(circle, rgba(238,174,202,1) 0%, rgba(148,187,233,1) 100%); */
+    justify-content: center;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    flex-direction: column;
+    /* display: none; */
+}
+#containerText{
+    width: 100vw;
+    height: 150px;
+    /* background-color: white; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.headingLetters{
+    font-size: 5vw;
+    font-family: 'Nosifer', sans-serif;
+    font-family: 'Foldit', sans-serif;
+    text-shadow: 2px 2px 5px red;
+    animation: textAnimation 1s 2 alternate;
+}
+#loadingBar{
+    width: 100vw;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#loading{
+    width: 80vw;
+    height: 10px;
+    background-image: linear-gradient(75deg,#40E0D0,#FF8C00,#FF0080,#FC5C7D,#6A82FB,#40E0D0);
+    background-size: 5000px;
+    border-radius: 10px;
+    box-shadow: 0.5px 0.5px 0.5px black;
+    animation: loadingBar 12s linear;
+    position: absolute;
+    left: 10%;
+}
+@keyframes loadingBar {
+    from{
+        width: 0vw;
+        background-position: 5000px;
+    }
+    to{
+        width: 80vw;
+        background-position: 0px;
+    }
+}
+@keyframes textAnimation {
+    from{
+        transform: scale(1) rotateY(360deg);
+    }
+    to{
+        transform: scale(2) rotateY(0deg);
+    }
+}
+#M{
+    animation-delay: 0s;
+    animation-timing-function: linear;
+}
+#Y{
+    animation-delay: 1s;
+    animation-timing-function: ease-out;
+}
+#i{
+    animation-delay: 2s;
+    animation-timing-function: ease;
+}
+#P{
+    animation-delay: 3s;
+    animation-timing-function: ease-in;
+}
+#O1{
+    animation-delay: 4s;
+    animation-timing-function: ease-in-out;
+}
+#R{
+    animation-delay: 5s;
+    animation-timing-function: linear;
+}
+#T{
+    animation-delay: 6s;
+    animation-timing-function: ease;
+}
+#F{
+    animation-delay: 7s;
+    animation-timing-function: ease-out;
+}
+#O2{
+    animation-delay: 8s;
+    animation-timing-function: ease-in-out;
+}
+#L{
+    animation-delay: 9s;
+    animation-timing-function: ease-in;
+}
+#I{
+    animation-delay: 10s;
+    animation-timing-function: linear;
+}
+#O3{
+    animation-delay: 11s;
+    animation-timing-function: ease-out;
+}
